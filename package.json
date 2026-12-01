@@ -58,19 +58,19 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@size-limit/preset-small-lib": "^14",
-    "@vitest/browser-playwright": "^4",
-    "@vitest/coverage-v8": "^4",
+    "@vitest/browser-playwright": "^5",
+    "@vitest/coverage-v8": "^5",
     "@vitest/eslint-plugin": "^1.0.1",
-    "@vitest/ui": "^4",
-    "dts-bundle-generator": "^9.5.1",
+    "@vitest/ui": "^5",
+    "dts-bundle-generator": "^10.0.0",
     "eslint": "^10.1.0",
     "eslint-plugin-jsdoc": "^65",
     "globals": "^17",
     "size-limit": "^14",
-    "tstyche": "^6.0.2",
-    "typescript": "^6.0.2",
+    "tstyche": "^7.2.5",
+    "typescript": "^7.0.2",
     "typescript-eslint": "^8",
-    "vitest": "^4"
+    "vitest": "^5"
   },
   "allowScripts": {
     "esbuild@0.28.2": true,
